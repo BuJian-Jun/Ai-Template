@@ -154,7 +154,7 @@ A：能。它面向通用应试复习设计，覆盖知识点梳理、重难点�
 A：没有绝对最优。日常复习推荐 DeepSeek、通义千问、豆包、Kimi 等中文能力强且易用的模型；长文档分析可考虑 Claude、Gemini。可点上方[适用 AI 模型](#适用-ai-模型)的快速访问链接直接试用。
 
 **Q：当前应该用 V1 还是 V2？**
-A：默认使用 [Ai_Exam_Review_Template.md](Ai_Exam_Review_Template.md)（当前版本）。如果想对比早期写法，可查看 [V2](V2.md) / [V1.md](V1.md)。
+A：默认使用 [Ai_Exam_Review_Template.md](Ai_Exam_Review_Template.md)（当前版本）。如果想对比早期写法，可查看 [V2](V2.md) / [V1](V1.md)。
 
 **Q：模板可以修改吗？**
 A：当然可以。模板是起点，你可按自己的学科特点自由调整，也欢迎分享优化版本。
